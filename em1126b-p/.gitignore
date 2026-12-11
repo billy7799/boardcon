@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.part
+*.pem
+*.key
+*.nmconnection
+**/settings-password
+**/viewer-password
+**/setup-code
+**/ai-enabled
+**/recording-settings.json
+**/picture-settings.json
+**/vendor/
+**/dependencies/
+**/calibration/
+**/coco128/

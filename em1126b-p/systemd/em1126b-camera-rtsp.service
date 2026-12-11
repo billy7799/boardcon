@@ -1,0 +1,14 @@
+[Unit]
+Description=EM1126B-P USB camera RTSP streaming
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Environment=LD_LIBRARY_PATH=%h/em1126b_rtsp/dependencies/usr/lib/aarch64-linux-gnu
+Environment=GI_TYPELIB_PATH=%h/em1126b_rtsp/dependencies/usr/lib/aarch64-linux-gnu/girepository-1.0
+ExecStart=/usr/bin/python3 -u %h/em1126b_rtsp/server.py
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target

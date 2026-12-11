@@ -1,0 +1,1 @@
+SUBSYSTEM=="misc", KERNEL=="rknpu", GROUP="video", MODE="0660"

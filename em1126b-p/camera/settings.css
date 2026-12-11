@@ -1,0 +1,43 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", "Malgun Gothic", system-ui, sans-serif;
+  background: #111620;
+  color: #f1f4fa;
+  --muted: #aab8cc;
+  --line: #36445b;
+  --accent: #73e2c5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: clamp(24px, 8vw, 88px) 18px; }
+main { max-width: 620px; margin: 0 auto; }
+header { margin-bottom: 24px; }
+h1 { margin: 0 0 8px; font-size: clamp(25px, 5vw, 36px); letter-spacing: -.045em; }
+p { margin: 0; line-height: 1.6; }
+header p, .hint { color: var(--muted); font-size: .9rem; }
+section { border: 1px solid var(--line); background: #1b2534; border-radius: 16px; }
+fieldset { border: 0; margin: 0; min-width: 0; padding: 4px clamp(14px, 5vw, 28px); }
+.setting { padding: 20px 0 17px; }
+.setting + .setting, footer { border-top: 1px solid var(--line); }
+.setting-heading { display: flex; justify-content: space-between; align-items: center; }
+label { font-size: 1rem; font-weight: 650; }
+output { color: var(--accent); font: 600 .92rem ui-monospace, Consolas, monospace; }
+input[type="range"] { width: 100%; margin: 13px 0 8px; accent-color: var(--accent); }
+.scale { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: .76rem; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 16px 0; }
+button { border: 1px solid var(--line); background: #242f42; color: inherit; padding: 10px 14px; border-radius: 8px; font: inherit; font-size: .83rem; cursor: pointer; }
+button:hover:enabled { border-color: var(--accent); }
+button:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+#status { font-size: .82rem; color: var(--muted); overflow-wrap: anywhere; }
+#status[data-error="true"] { color: #ffaaa6; }
+.hint { margin-top: 13px; }
+.setting-hint { margin-top: 8px; color: var(--muted); font-size: .79rem; }
+
+.stream-panel { margin-bottom: 16px; padding: 16px clamp(14px, 5vw, 28px); }
+.stream-panel h2 { margin: 0 0 8px; font-size: 1.1rem; }
+.stream-panel code { color: var(--accent); overflow-wrap: anywhere; }
+.stream-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+.recording-option { padding-top: 8px; }
+.recording-option + .recording-option { margin-top: 14px; border-top: 1px solid var(--line); }
+.recording-option [role="status"] { margin-left: 8px; color: var(--accent); font-size: .85rem; }
